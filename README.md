@@ -1,7 +1,16 @@
-## Hi there 👋
+## HEY!
 
-- 🔭 I’m currently working on trying to survive college.
-- 🌱 I’m currently doing a BS in Data Science.
-- 💬 Ask me about the weather? or horror-related stuff
-- 📫 How to reach me: 417-379-3689
-- ⚡ Fun fact: I dropped out of Dental School
+### ⚫ Current Status:
+Currently trying to survive college.
+
+### ⚫ What I'm Studying:
+I'm doing a **B.S. in Data Science
+
+### ⚫ Ask me about:
+The weather. Just Kidding. Anything horror-related is my forte
+
+### ⚫ Fun Fact:
+I dropped out of Dental School thinking Data Sc was less evil.
+
+
+#...IT IS NOT :)
